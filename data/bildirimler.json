@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "daily": {
+    "normal": {
+      "morning": [
+        {
+          "id": "normal_morning_01",
+          "title": "Güne Besmeleyle Başla 🌿",
+          "body": "Yeni bir gün, yeni bir fırsat. Bugün kendine ve Rabbine biraz zaman ayırmaya ne dersin?"
+        },
+        {
+          "id": "normal_morning_02",
+          "title": "Bugün Bir Dua Et 🤲",
+          "body": "Belki bugün edeceğin bir dua, güzel bir kapının açılmasına vesile olur. Kalbinden geçenleri Rabbine anlat."
+        },
+        {
+          "id": "normal_morning_03",
+          "title": "Günün Bereketli Olsun 🌸",
+          "body": "Küçük bir iyilik, içten bir dua, güzel bir söz… Bugün kendine manevi bir güzellik hediye et."
+        },
+        {
+          "id": "normal_morning_04",
+          "title": "Kalbine Bir Mola Ver 🕊️",
+          "body": "Günün telaşına başlamadan önce birkaç dakikanı Rabbini anmaya ayır. Kalbin huzur bulsun."
+        },
+        {
+          "id": "normal_morning_05",
+          "title": "Günün Okuması Hazır 📖",
+          "body": "Bugünün okuması uygulamada seni bekliyor. Güne birkaç dakikalık güzel bir okumayla başlamak ister misin?"
+        },
+        {
+          "id": "normal_morning_06",
+          "title": "Güzel Bir Gün Seni Bekliyor ☀️",
+          "body": "Bir tebessüm, güzel bir söz, içten bir dua… Küçük iyiliklerle gününü güzelleştirmeyi unutma."
+        },
+        {
+          "id": "normal_morning_07",
+          "title": "Bugünün Duası Yanında 🌙",
+          "body": "Günün koşturmacasında kalbine de yer aç. Günün duasını okumak bile gününe huzur katabilir."
+        }
+      ],
+      "evening": [
+        {
+          "id": "normal_evening_01",
+          "title": "Günü Güzel Tamamla 🌙",
+          "body": "Günün okuması için birkaç dakikan var mı? Sakin bir okuma, günü tamamlamanın güzel bir yolu."
+        },
+        {
+          "id": "normal_evening_02",
+          "title": "Biraz da Kalbini Dinle 🤍",
+          "body": "Günün yorgunluğunu geride bırak. Rabbine şükret, dualarını et ve kalbine huzur ver."
+        },
+        {
+          "id": "normal_evening_03",
+          "title": "Bugün Şükrettin mi? 🌿",
+          "body": "Sahip olduğun nimetleri hatırla. Bugün için bir “Elhamdülillah” demeye ne dersin?"
+        },
+        {
+          "id": "normal_evening_04",
+          "title": "Günün Duası Seni Bekliyor 🤲",
+          "body": "Dinlenmeden önce günün duasını oku. Ardından kendin ve sevdiklerin için gönülden bir dua da sen ekle."
+        },
+        {
+          "id": "normal_evening_05",
+          "title": "Bir Dua ile Geceye 🌙",
+          "body": "İçinden geçenleri Rabbine anlat. Kendin, sevdiklerin ve bütün müminler için dua etmeyi unutma."
+        },
+        {
+          "id": "normal_evening_06",
+          "title": "Bugün Bir İyilik Yaptın mı? 💚",
+          "body": "Küçük bir iyilik bile çok kıymetli. Bugünün güzelliklerini hatırla, yarın için yeni bir niyet et."
+        },
+        {
+          "id": "normal_evening_07",
+          "title": "Huzurla Dinlen 🕊️",
+          "body": "Günü şükür ve istiğfarla tamamla. Rabbinden huzurlu bir gece ve hayırlı bir yarın dile."
+        }
+      ]
+    },
+    "ramazan": {
+      "morning": [
+        {
+          "id": "ramadan_morning_01",
+          "title": "Ramazan'ın Bereketi 🌙",
+          "body": "Bir Ramazan sabahına daha uyandık. Bugün de niyetini tazele, Kur'an'a ve duaya zaman ayır."
+        },
+        {
+          "id": "ramadan_morning_02",
+          "title": "Bugün Bir Ayet Oku 📖",
+          "body": "Ramazan, Kur'an ile güzelleşir. Bugün birkaç ayet okumak için kendine güzel bir zaman ayır."
+        },
+        {
+          "id": "ramadan_morning_03",
+          "title": "Ramazan'da Bir İyilik 💚",
+          "body": "Bugün bir gönle dokun, bir ihtiyaç sahibini hatırla. Ramazan'ın paylaşma güzelliğini yaşat."
+        },
+        {
+          "id": "ramadan_morning_04",
+          "title": "Bugünün Duasını Et 🤲",
+          "body": "Ramazan'ın bu güzel gününde gönlünden geçenleri Rabbine anlat. Kendin ve sevdiklerin için dua et."
+        },
+        {
+          "id": "ramadan_morning_05",
+          "title": "Bir Zikirle Başla 🌿",
+          "body": "Bugün de dilini zikirle, kalbini şükürle güzelleştir. Günün zikri seni bekliyor."
+        },
+        {
+          "id": "ramadan_morning_06",
+          "title": "Ramazan Yolculuğun Sürüyor ✨",
+          "body": "Her gün yeni bir fırsat. Bugünün görevini keşfet, küçük ama güzel bir adım daha at."
+        },
+        {
+          "id": "ramadan_morning_07",
+          "title": "Bugün Kendine Zaman Ayır 🤍",
+          "body": "Dünya telaşından biraz uzaklaş. Ramazan'ın huzurunu hissetmek için birkaç dakikanı ibadete ayır."
+        }
+      ],
+      "evening": [
+        {
+          "id": "ramadan_evening_01",
+          "title": "Ramazan Akşamı 🌙",
+          "body": "Bir günü daha geride bırakırken şükretmeyi unutma. Bugünün duası ve zikri seni bekliyor."
+        },
+        {
+          "id": "ramadan_evening_02",
+          "title": "Kur'an'la Birkaç Dakika 📖",
+          "body": "Ramazan'ın bereketli akşamında Kur'an okumaya ne dersin? Kaldığın yerden devam et."
+        },
+        {
+          "id": "ramadan_evening_03",
+          "title": "Duanı Eksik Etme 🤲",
+          "body": "Bu mübarek günlerde kendini, aileni ve tüm ümmeti dualarına kat. Gönlünden geçenleri Rabbine anlat."
+        },
+        {
+          "id": "ramadan_evening_04",
+          "title": "Kendine Bir Mola Ver 🌿",
+          "body": "Günün zikrini tamamlamak ve kendine manevi bir mola vermek için güzel bir zaman."
+        },
+        {
+          "id": "ramadan_evening_05",
+          "title": "Bugün Neler Öğrendin? ✨",
+          "body": "Bugünün ayetine ve hadisine göz at. Ramazan'ı öğrenerek ve hissederek geçir."
+        },
+        {
+          "id": "ramadan_evening_06",
+          "title": "Bir Şükür, Bir Dua 🤍",
+          "body": "Bugünün nimetlerini hatırla. Şükret, istiğfar et ve yarın için güzel bir niyetle dinlen."
+        },
+        {
+          "id": "ramadan_evening_07",
+          "title": "Güzel Bir Gece Olsun 🌙",
+          "body": "Ramazan'ın huzur dolu gecesinde Rabbine yönel. Bir dua, biraz Kur'an ve içten bir istiğfar…"
+        }
+      ]
+    }
+  },
+  "special_days": [
+    {
+      "id": "recep_start",
+      "date": "recep_start",
+      "time": "11:00",
+      "title": "Üç Aylar Başladı 🌙",
+      "body": "Recep ayı başladı. Manevi bir yenilenme için güzel bir fırsat. Niyetini tazele, dualarına zaman ayır."
+    },
+    {
+      "id": "regaip",
+      "date": "regaip",
+      "time": "19:00",
+      "title": "Regaip Kandilin Mübarek Olsun 🌙",
+      "body": "Üç ayların ilk kandili bu gece. Niyetlerini tazele, dualarında kendine ve sevdiklerine yer ayır."
+    },
+    {
+      "id": "recep_middle",
+      "date": "recep_start",
+      "add_days": 14,
+      "time": "11:00",
+      "title": "Recep'in Yarısı 🌿",
+      "body": "Recep ayının yarısını geride bıraktık. Kalan günleri dua ve istiğfarla güzelleştirmeye ne dersin?"
+    },
+    {
+      "id": "mirac",
+      "date": "recep_start",
+      "add_days": 25,
+      "time": "19:00",
+      "title": "Miraç Kandilin Mübarek Olsun 🌙",
+      "body": "Beş vakit namazın farz kılındığı bu mübarek gecede, gönlünden geçenleri secdede Rabbine anlat."
+    },
+    {
+      "id": "recep_end",
+      "date": "saban_start",
+      "add_days": -1,
+      "time": "11:00",
+      "title": "Recep Ayına Veda 🤍",
+      "body": "Recep ayının sonuna geldik. Güzel niyetlerini hatırla ve Şaban ayına kalbini hazırla."
+    },
+    {
+      "id": "saban_start",
+      "date": "saban_start",
+      "time": "11:00",
+      "title": "Şaban Ayı Geldi 🌸",
+      "body": "Şaban ayı başladı, Ramazan'a hazırlık vakti. Günlerini Kur'an, dua ve salavatla güzelleştir."
+    },
+    {
+      "id": "berat",
+      "date": "saban_start",
+      "add_days": 13,
+      "time": "19:00",
+      "title": "Berat Kandilin Mübarek Olsun 🌙",
+      "body": "Af ve mağfiret gecesi. İstiğfar et, gönlünü ferahlat ve Ramazan'a huzurlu bir kalple hazırlan."
+    },
+    {
+      "id": "saban_middle",
+      "date": "saban_start",
+      "add_days": 14,
+      "time": "11:00",
+      "title": "Şaban'ın Ortasındayız 🌙",
+      "body": "Şaban ayının yarısı geride kaldı. Ramazan'a kalbini hazırlamak için güzel bir zaman."
+    },
+    {
+      "id": "saban_end",
+      "date": "ramazan_start",
+      "add_days": -1,
+      "time": "11:00",
+      "title": "Ramazan Kapıda 🤲",
+      "body": "On bir ayın sultanına kavuşmaya az kaldı. Niyetlerini belirle, kalbinde Ramazan'a güzel bir yer aç."
+    },
+    {
+      "id": "ramazan_start",
+      "date": "ramazan_start",
+      "time": "11:00",
+      "title": "Ramazan'a Hoş Geldin 🌙",
+      "body": "Bugün Ramazan'ın ilk günü. Hoş geldin bu güzel aya! Rabbim oruçlarını ve dualarını kabul eylesin."
+    },
+    {
+      "id": "ramazan_middle",
+      "date": "ramazan_start",
+      "add_days": 14,
+      "time": "11:00",
+      "title": "Ramazan'ın Ortası 🌿",
+      "body": "Ramazan'ın yarısını geride bıraktık. Kalan günleri daha da güzel değerlendirmek için niyetini tazele."
+    },
+    {
+      "id": "kadir",
+      "date": "ramazan_start",
+      "add_days": 25,
+      "time": "20:30",
+      "title": "Kadir Gecen Mübarek Olsun 🌙",
+      "body": "Bin aydan daha hayırlı bu gecede dualarını eksik etme. Rabbimizden af ve mağfiret dile."
+    },
+    {
+      "id": "ramazan_end",
+      "date": "ramazan_end",
+      "time": "11:00",
+      "title": "Ramazan'a Veda Vakti 🤍",
+      "body": "Bugün Ramazan'ın son günü. Bu güzel ayı dua, Kur'an, şükür ve iyilikle uğurla."
+    },
+    {
+      "id": "ramazan_bayrami",
+      "date": "ramazan_end",
+      "add_days": 1,
+      "time": "08:30",
+      "title": "Bayramın Mübarek Olsun 🌸",
+      "body": "Ramazan Bayramın mübarek olsun! Rabbim tuttuğumuz oruçları ve yaptığımız ibadetleri kabul eylesin."
+    }
+  ],
+  "sahur": [
+    {
+      "id": "sahur_01",
+      "title": "Sahur Vakti 🌙",
+      "body": "Ramazan'ın bereketli sahur vakti. Niyetini et ve bu güzel vaktin huzurunu yaşa."
+    },
+    {
+      "id": "sahur_02",
+      "title": "Bereketli Bir Sahur 🤲",
+      "body": "Sahurda bereket vardır. Bugün de orucuna niyet et, sevdiklerin için dua etmeyi unutma."
+    },
+    {
+      "id": "sahur_03",
+      "title": "Güne Niyetle Başla 🌿",
+      "body": "Yeni bir oruç gününe hazırlanıyorsun. Niyetini tazele, sahurunu yap ve hayırlı bir gün dile."
+    }
+  ],
+  "iftar": {
+    "title": "İftar Vakti 🌙",
+    "body": "İftar vakti! Allah oruçlarımızı kabul etsin 🤲",
+    "dua": {
+      "arabic": "ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+      "transliteration": "Zehebe'z-zama'ü vebtelleti'l-urûku ve sebete'l-ecru inşâallah.",
+      "meaning": "Susuzluk gitti, damarlar ıslandı ve Allah dilerse sevap kesinleşti.",
+      "source": "Ebu Davud 2357, Nesei Ameli’l-Yevm 301, Hakim 1/42, Beyhaki 4/239, Begavi 1740, Albânî İrvau’l-Ğalil Fi Tahrici Ehadisi Menari’s-Sebil 920"
+    }
+  },
+  "refresh": {
+    "title": "Vakitler Güncel Kalsın 🌿",
+    "body": "Namaz vakti bildirimlerinin devam etmesi için uygulamayı bir kez açman yeterli."
+  }
+}
