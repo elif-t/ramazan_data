@@ -16,11 +16,10 @@
     "ramazan_end": "2026-03-20"
   },
   "2027": {
-    "recep_start": "2027-01-05",
-    "recep_end": "2027-02-04",
-    "saban_start": "2027-02-05",
-    "saban_end": "2027-02-07",
-    "ramazan_start": "2027-02-08",
-    "ramazan_end": "2027-03-09"
+  "recep_start": "2026-12-10",
+  "saban_start": "2027-01-09",
+  "saban_end": "2027-02-07",
+  "ramazan_start": "2027-02-08",
+  "ramazan_end": "2027-03-08"
   }
 }
