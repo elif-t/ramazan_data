@@ -1,5 +1,99 @@
 {
   "version": 1,
+  "genel": [
+    {
+      "id": "genel_01",
+      "title": "Güne Besmeleyle Başla 🌿",
+      "body": "Yeni bir gün, yeni bir fırsat. Bugün kendine ve Rabbine biraz zaman ayırmaya ne dersin?"
+    },
+    {
+      "id": "genel_02",
+      "title": "Bugün Bir Ayet Oku 📖",
+      "body": "Ramazan, Kur'an ile güzelleşir. Bugün birkaç ayet okumak için kendine güzel bir zaman ayır.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "genel_03",
+      "title": "Bir Dua ile Başla 🤲",
+      "body": "Güne başlamadan önce kalbinden geçenleri Rabbine anlat. Bazen içten bir dua, insana yeniden güç verir."
+    },
+    {
+      "id": "genel_04",
+      "title": "Bugün Şükretmeyi Unutma 🌸",
+      "body": "Sahip olduğun küçük bir nimeti fark et ve gönülden Elhamdülillah de. Şükür, kalbe güzellik katar."
+    },
+    {
+      "id": "genel_05",
+      "title": "Bir Gönle Dokun 💚",
+      "body": "Bugün birine güzel bir söz söyle ya da hâlini hatırını sor. İyilik bazen küçücük bir adımla başlar."
+    },
+    {
+      "id": "genel_06",
+      "title": "Sabırla Devam Et 🕊️",
+      "body": "Her şey hemen yoluna girmeyebilir. Bugün elinden geleni yap, sabırla ve güzel bir niyetle devam et."
+    },
+    {
+      "id": "genel_07",
+      "title": "Kalbine Huzur Ver 🤍",
+      "body": "Günün içinde birkaç dakika dur ve Rabbini hatırla. Zihnini sakinleştir, kalbine huzur için yer aç."
+    },
+    {
+      "id": "genel_08",
+      "title": "Güzel Bir Söz Söyle 🌷",
+      "body": "Bugün sözlerinle birinin yüzünü güldür. Güzellikle konuşmak da paylaşabileceğin bir iyiliktir."
+    },
+    {
+      "id": "genel_09",
+      "title": "Niyetini Tazele ✨",
+      "body": "Yapacağın işlere güzel bir niyetle başla. Küçük adımlarını bile anlamlı kılan, kalbindeki niyettir."
+    },
+    {
+      "id": "genel_10",
+      "title": "Affetmeye Bir Adım 🤍",
+      "body": "Kalbindeki bir kırgınlığı düşün. Bugün affetmeye ya da arayı düzeltmeye küçük bir adım atabilir misin?"
+    },
+    {
+      "id": "genel_11",
+      "title": "Kendin İçin Dua Et 🤲",
+      "body": "İhtiyaçlarını, umutlarını ve endişelerini Rabbine aç. Kendin için gönülden dua etmeye bugün de vakit ayır."
+    },
+    {
+      "id": "genel_12",
+      "title": "İyiliği Erteleme 🌿",
+      "body": "Aklına gelen bir iyiliği yarına bırakma. Bugün küçük bir güzellikle birinin gününü değiştirebilirsin."
+    },
+    {
+      "id": "genel_13",
+      "title": "Biraz Sessizlik, Biraz Huzur 🕊️",
+      "body": "Günün telaşından uzaklaş ve birkaç dakika kendinle kal. Bu zamanı dua, tefekkür veya zikirle değerlendir."
+    },
+    {
+      "id": "genel_14",
+      "title": "Güzel Bir Niyet, Güzel Bir Gün ☀️",
+      "body": "Bugün nasıl biri olmak istediğini düşün. Merhameti, nezaketi ve iyiliği gününün bir parçası yap."
+    },
+    {
+      "id": "genel_15",
+      "title": "Şükür İçin Bir Sebep Bul 🌼",
+      "body": "Bugün hayatındaki üç güzelliği hatırla. Her biri için şükret ve nimetlerin kıymetini fark et."
+    },
+    {
+      "id": "genel_16",
+      "title": "Zikre Zaman Ayır 🌿",
+      "body": "Günün hangi anında olursan ol, dilini zikirle meşgul et. Kalbine iyi gelecek birkaç dakika ayır."
+    },
+    {
+      "id": "genel_17",
+      "title": "Umudunu Kaybetme 🌱",
+      "body": "Zorlandığın bir konu varsa bugün de elinden geleni yap. Rabbinden hayır dile ve umudunu diri tut."
+    },
+    {
+      "id": "genel_18",
+      "title": "Bugün Birini Dinle 🤍",
+      "body": "Bir yakınına gerçekten kulak ver. Bazen birini dikkatle dinlemek, ona verebileceğin en güzel destek olur."
+    }
+  ],
+  "hatirlatma": [],
   "daily": {
     "normal": {
       "morning": [
