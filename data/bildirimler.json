@@ -25,7 +25,7 @@
     {
       "id": "genel_05",
       "title": "Bir Gönle Dokun 💚",
-      "body": "Bugün birine güzel bir söz söyle ya da hâlini hatırını sor. İyilik bazen küçücük bir adımla başlar."
+      "body": "Bugün birine güzel bir söz söyle, yardım et ya da sadece hâlini hatırını sor. İyilik bazen küçücük bir adımla başlar."
     },
     {
       "id": "genel_06",
@@ -50,7 +50,7 @@
     {
       "id": "genel_10",
       "title": "Affetmeye Bir Adım 🤍",
-      "body": "Kalbindeki bir kırgınlığı düşün. Bugün affetmeye ya da arayı düzeltmeye küçük bir adım atabilir misin?"
+      "body": "Kalbinde taşıdığın kırgınlıkları düşün. Bugün affetmeye, anlamaya veya arayı düzeltmeye küçük bir adım atabilir misin?"
     },
     {
       "id": "genel_11",
@@ -60,7 +60,7 @@
     {
       "id": "genel_12",
       "title": "İyiliği Erteleme 🌿",
-      "body": "Aklına gelen bir iyiliği yarına bırakma. Bugün küçük bir güzellikle birinin gününü değiştirebilirsin."
+      "body": "Aklına gelen güzel bir iyiliği yarına bırakma. Bugün yapabileceğin küçük bir güzellikle birinin gününü değiştirebilirsin."
     },
     {
       "id": "genel_13",
@@ -80,7 +80,7 @@
     {
       "id": "genel_16",
       "title": "Zikre Zaman Ayır 🌿",
-      "body": "Günün hangi anında olursan ol, dilini zikirle meşgul et. Kalbine iyi gelecek birkaç dakika ayır."
+      "body": "Günün hangi anında olursan ol, dilini güzel sözlerle ve zikirle meşgul et. Kalbine iyi gelecek birkaç dakika ayır."
     },
     {
       "id": "genel_17",
@@ -91,9 +91,214 @@
       "id": "genel_18",
       "title": "Bugün Birini Dinle 🤍",
       "body": "Bir yakınına gerçekten kulak ver. Bazen birini dikkatle dinlemek, ona verebileceğin en güzel destek olur."
+    },
+    {
+      "id": "genel_19",
+      "title": "Kalbin Duayla Ferahlasın 🤲",
+      "body": "Bugün gönlünden geçenleri Rabbine aç. İçten bir dua, kalbine umut ve huzur versin."
+    },
+    {
+      "id": "genel_20",
+      "title": "Tevekkülle İlerle 🌿",
+      "body": "Elinden geleni yaptıktan sonra sonucu Rabbine bırak. Bugün kalbini güven ve umutla besle."
+    },
+    {
+      "id": "genel_21",
+      "title": "Merhameti Çoğalt 🤍",
+      "body": "Bugün kendine ve çevrendekilere şefkatle yaklaş. Bir anlayış ve nezaket, nice güzelliğe vesile olabilir."
+    },
+    {
+      "id": "genel_22",
+      "title": "Oruçla Gelen Sabır 🌙",
+      "body": "Açlığın ve susuzluğun hatırlattıklarını düşün. Bugün sabrını, dilini ve kalbini güzellikle koru.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "genel_23",
+      "title": "İftarın Bereketini Paylaş 🤲",
+      "body": "İftar sofrasında nimetin kıymetini hatırla. İmkânın varsa bir lokmanı ihtiyaç sahibiyle paylaş.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "genel_24",
+      "title": "Kur'an'a Bir Sayfa Daha 📖",
+      "body": "Ramazan'ın güzelliğine Kur'an'la ortak ol. Bugün birkaç ayet okumaya gönlünde yer aç.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "genel_25",
+      "title": "Sahurun Sessiz Bereketi 🌙",
+      "body": "Sahurun huzurunda niyetini tazele. Yeni güne dua ve güzel davranışlarla hazırlan.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "genel_26",
+      "title": "İftar Öncesi Gönülden Dua 🤲",
+      "body": "Güneş batarken dualarına sevdiklerini ve bütün ihtiyaç sahiplerini de kat.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "genel_27",
+      "title": "Mukabeleyle Güzelleşen Gün 📖",
+      "body": "Kur'an'ın sesine ve anlamına kulak ver. Ramazan'da mukabele için gönlünde bir zaman ayır.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "genel_28",
+      "title": "Teravihin Huzuru 🌙",
+      "body": "Ramazan gecesini ibadetle güzelleştir. Teravihte kalbini sükûnete ve duaya yönelt.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "genel_29",
+      "title": "Paylaşmanın Ayı 💚",
+      "body": "Ramazan'ın bereketini paylaşarak çoğalt. Bir ikram, yardım veya güzel sözle bir gönle dokun.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "genel_30",
+      "title": "Kadir Gecesine Umutla ✨",
+      "body": "Ramazan'ın kıymetli gecelerini dua ve ibadetle değerlendir. Rabbinden af ve hayır dile.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "genel_31",
+      "title": "Bugün Yeni Bir Başlangıç ☀️",
+      "body": "Düne takılı kalma. Bugün önüne çıkan fırsatları fark et ve güzel bir adımla başla.",
+      "donem": "normal"
+    },
+    {
+      "id": "genel_32",
+      "title": "Güne Gülümseyerek Başla 🌸",
+      "body": "Kendine iyi gelecek küçük bir şey seç. Günün içinde güzellikleri fark etmeyi unutma.",
+      "donem": "normal"
+    },
+    {
+      "id": "genel_33",
+      "title": "İçindeki Gücü Hatırla 🌱",
+      "body": "Zor görünen işler küçük adımlarla kolaylaşır. Kendine güven ve bugün bir adım at.",
+      "donem": "normal"
+    },
+    {
+      "id": "genel_34",
+      "title": "Bugün Öğrenmeye Açık Ol 📚",
+      "body": "Yeni bir bilgiye, fikre veya deneyime kapı arala. Öğrenmenin heyecanını gününe kat.",
+      "donem": "normal"
+    },
+    {
+      "id": "genel_35",
+      "title": "Kendine Zaman Tanı 🤍",
+      "body": "Her şeyi aynı anda başarmak zorunda değilsin. Sakin ilerle, çabanın değerini bil.",
+      "donem": "normal"
+    },
+    {
+      "id": "genel_36",
+      "title": "Güzel Bir Başlangıç Yap 🌿",
+      "body": "Bugün önceliğini belirle ve dikkatini ona ver. Düzenli küçük adımlar büyük işler doğurur.",
+      "donem": "normal"
+    },
+    {
+      "id": "genel_37",
+      "title": "Nezaketle Güzelleştir 🌷",
+      "body": "Bugün karşılaştığın insanlara nazik davran. Küçük bir tebessüm bile günün havasını değiştirebilir.",
+      "donem": "normal"
+    },
+    {
+      "id": "genel_38",
+      "title": "Biraz Dışarı Çık ☀️",
+      "body": "Mümkünse temiz hava al ve çevrendeki güzellikleri fark et. Kendine kısa bir yenilenme molası ver.",
+      "donem": "normal"
+    },
+    {
+      "id": "genel_39",
+      "title": "Hayallerine Bir Adım At ✨",
+      "body": "Aklındaki güzel hedef için bugün küçük de olsa bir şey yap. Başlamak, yolun önemli bir parçasıdır.",
+      "donem": "normal"
+    },
+    {
+      "id": "genel_40",
+      "title": "Günü Güzellikle Karşıla 🌼",
+      "body": "Bugün karşına çıkan güzellikleri fark et. Umudunu koru ve kendine iyi davran.",
+      "donem": "normal"
     }
   ],
-  "hatirlatma": [],
+  "hatirlatma": [
+    {
+      "id": "hatirlatma_01",
+      "title": "Bugünkü Hedeflerine Bakmak İster misin? 🌿",
+      "body": "Bugün kendin için belirlediğin küçük hedeflere göz atmak ister misin?"
+    },
+    {
+      "id": "hatirlatma_02",
+      "title": "Günün Okumasını Yaptın mı? 📖",
+      "body": "Bugünkü okumaya henüz fırsat bulamadıysan şimdi birkaç dakikanı ayırabilirsin."
+    },
+    {
+      "id": "hatirlatma_03",
+      "title": "Namazlarını İşaretledin mi? 🤲",
+      "body": "Bugünkü namaz takibini tamamlamak ister misin? Takip sayfasına göz atabilirsin."
+    },
+    {
+      "id": "hatirlatma_04",
+      "title": "Bugünün Duasına Göz At 🌙",
+      "body": "Günün duasını okumak için kendine sakin bir an ayırmak ister misin?"
+    },
+    {
+      "id": "hatirlatma_05",
+      "title": "Zikrini Tamamlamak İster misin? 🌿",
+      "body": "Bugünün zikrine henüz vakit ayıramadıysan şimdi kısa bir mola verebilirsin."
+    },
+    {
+      "id": "hatirlatma_06",
+      "title": "Bugün Bir Ayet Okudun mu? 📖",
+      "body": "Kur'an okumaya bugün de birkaç dakika ayırmak ister misin?"
+    },
+    {
+      "id": "hatirlatma_07",
+      "title": "Günün Nasıl Geçti? 🤍",
+      "body": "Bugün yaptığın güzel şeyleri hatırlamak ve hedeflerine göz atmak ister misin?"
+    },
+    {
+      "id": "hatirlatma_08",
+      "title": "Takip Sayfana Uğramak İster misin? ✨",
+      "body": "Bugünkü ilerlemeni görmek için Takip sayfasına göz atabilirsin."
+    },
+    {
+      "id": "hatirlatma_09",
+      "title": "Oruç Takibini Yaptın mı? 🌙",
+      "body": "Bugünkü orucunu takip sayfasında işaretlemek ister misin? Allah kabul etsin.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "hatirlatma_10",
+      "title": "Teravih Vaktini Hatırla 🤲",
+      "body": "Bu akşam teravih namazı için kendine zaman ayırmak ister misin?",
+      "donem": "ramazan"
+    },
+    {
+      "id": "hatirlatma_11",
+      "title": "Mukabeleye Katıldın mı? 📖",
+      "body": "Bugünkü mukabele veya Kur'an okuman için hâlâ birkaç dakikan olabilir.",
+      "donem": "ramazan"
+    },
+    {
+      "id": "hatirlatma_12",
+      "title": "Ramazan Görevlerine Göz At 🌿",
+      "body": "Bugünkü Ramazan hedeflerini ve ibadet takibini tamamlamak ister misin?",
+      "donem": "ramazan"
+    },
+    {
+      "id": "hatirlatma_13",
+      "title": "İftar Sonrası Bir Mola 🤍",
+      "body": "İftarın ardından gününü gözden geçirmek ve ibadetlerini işaretlemek ister misin?",
+      "donem": "ramazan"
+    },
+    {
+      "id": "hatirlatma_14",
+      "title": "Yarın İçin Hazır mısın? 🌙",
+      "body": "Günü tamamlamadan önce yarınki küçük hedeflerini düşünmek ister misin?"
+    }
+  ],
   "daily": {
     "normal": {
       "morning": [
