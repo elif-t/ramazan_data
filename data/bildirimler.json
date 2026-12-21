@@ -9,7 +9,7 @@
     {
       "id": "genel_02",
       "title": "Bugün Bir Ayet Oku 📖",
-      "body": "Ramazan, Kur'an ile güzelleşir. O kitap (Kur’ân); onda asla şüphe yoktur. O, müttakîler için bir yol göstericidir.",
+      "body": "O kitap (Kur’ân); onda asla şüphe yoktur. O, müttakîler için bir yol göstericidir. (Bakara, 2)",
       "donem": "ramazan"
     },
     {
@@ -30,7 +30,7 @@
     {
       "id": "genel_06",
       "title": "Sabırla Devam Et 🕊️",
-      "body": "Ey iman edenler! Sabrederek ve namaz kılarak Allah’tan yardım isteyin! Çünkü Allah, sabredenlerle beraberdir."
+      "body": "Sabrederek ve namaz kılarak Allah’tan yardım isteyin. Allah, sabredenlerle beraberdir. (Bakara, 153)"
     },
     {
       "id": "genel_07",
@@ -40,7 +40,7 @@
     {
       "id": "genel_08",
       "title": "Güzel Bir Söz Söyle 🌷",
-      "body": "Allah’a çağıran, salih amel işleyen ve “Ben Müslümanlardanım” diyenden daha güzel sözlü kim olabilir?"
+      "body": "Allah’a çağıran, salih amel işleyen ve “Ben Müslümanlardanım” diyenden daha güzel sözlü kim olabilir? (Fussilet, 33)"
     },
     {
       "id": "genel_09",
@@ -50,7 +50,7 @@
     {
       "id": "genel_10",
       "title": "Affetmeye Bir Adım 🤍",
-      "body": "O takvâ sahipleri, bollukta da darlıkta da Allah yolunda harcar, öfkelerini yutar ve insanların kusurlarını affederler."
+      "body": "Takvâ sahipleri öfkelerini yutar ve insanların kusurlarını affederler. (Âl-i İmrân, 134)"
     },
     {
       "id": "genel_11",
@@ -60,7 +60,7 @@
     {
       "id": "genel_12",
       "title": "İyiliği Erteleme 🌿",
-      "body": "Aklına gelen güzel bir iyiliği yarına bırakma. Bugün yapabileceğin küçük bir güzellikle birinin gününü değiştirebilirsin."
+      "body": "Aklına gelen bir iyiliği yarına bırakma. Bugün küçük bir güzellikle birinin gününü değiştirebilirsin."
     },
     {
       "id": "genel_13",
@@ -95,7 +95,7 @@
     {
       "id": "genel_19",
       "title": "Kalbin Duayla Ferahlasın 🤲",
-      "body": "Bana dua edenin duasına icâbet ederim."
+      "body": "Bana dua edenin duasına icâbet ederim. (Bakara, 186)"
     },
     {
       "id": "genel_20",
@@ -127,14 +127,14 @@
     },
     {
       "id": "genel_25",
-      "title": "Sahurun Sessiz Bereketi 🌙",
-      "body": "Sahurun huzurunda niyetini tazele. Yeni güne dua ve güzel davranışlarla hazırlan.",
+      "title": "Sahurdaki Niyetini Hatırla 🌙",
+      "body": "Sahurda ettiğin niyeti gün boyu hatırla. Bugünü dua ve güzel davranışlarla geçir.",
       "donem": "ramazan"
     },
     {
       "id": "genel_26",
-      "title": "İftar Öncesi Gönülden Dua 🤲",
-      "body": "Güneş batarken dualarına sevdiklerini ve bütün ihtiyaç sahiplerini de kat.",
+      "title": "İftarda Gönülden Dua 🤲",
+      "body": "Bu akşam iftar vaktinde dualarına sevdiklerini ve bütün ihtiyaç sahiplerini de kat.",
       "donem": "ramazan"
     },
     {
@@ -176,25 +176,25 @@
     {
       "id": "genel_33",
       "title": "Rabbini An 🤍",
-      "body": "Kalpler ancak Allah'ı anmakla huzura kavuşur.",
+      "body": "Kalpler ancak Allah’ı anmakla huzura kavuşur. (Ra’d, 28)",
       "donem": "normal"
     },
     {
       "id": "genel_34",
       "title": "Rabbinden İyilik İste 🌸",
-      "body": "Rabbimiz bize dünyada da iyilik ver, âhirette de iyilik ver ve bizi cehennem azâbından koru.",
+      "body": "Rabbimiz! Bize dünyada da iyilik ver, âhirette de iyilik ver ve bizi cehennem azâbından koru. (Bakara, 201)",
       "donem": "normal"
     },
     {
       "id": "genel_35",
       "title": "Ahiretin İçin Çalış ✨",
-      "body": "Kıyâmet günü herkes dünyada iken yaptığı iyilik ve kötülükleri önünde hazır bulacak.",
+      "body": "Kıyâmet günü herkes dünyada iken yaptığı iyilik ve kötülükleri önünde hazır bulacak. (Âl-i İmrân, 30)",
       "donem": "normal"
     },
     {
       "id": "genel_36",
-      "title": "Yalandan Kaçın 🌿",
-      "body": "Yalan söylemeleri sebebiyle onlar için can yakıcı bir azap vardır.",
+      "title": "Doğrulukla Yaşa 🌿",
+      "body": "Ey iman edenler! Allah’a karşı gelmekten sakının ve doğrularla beraber olun. (Tevbe, 119)",
       "donem": "normal"
     },
     {
@@ -212,7 +212,7 @@
     {
       "id": "genel_39",
       "title": "Gıybetten Kaçın 🌿",
-      "body": "Birbirinizin gıybetini yapmayın.",
+      "body": "Birbirinizin gıybetini yapmayın. (Hucurât, 12)",
       "donem": "normal"
     },
     {
@@ -225,7 +225,7 @@
   "hatirlatma": [
     {
       "id": "hatirlatma_01",
-      "title": "Bugünkü Hedeflerine Bakmak İster misin? 🌿",
+      "title": "Hedeflerine Göz At 🌿",
       "body": "Bugün kendin için belirlediğin küçük hedeflere göz atmak ister misin?"
     },
     {
@@ -245,7 +245,7 @@
     },
     {
       "id": "hatirlatma_05",
-      "title": "Zikrini Tamamlamak İster misin? 🌿",
+      "title": "Zikrin Seni Bekliyor 🌿",
       "body": "Bugünün zikrine henüz vakit ayıramadıysan şimdi kısa bir mola verebilirsin."
     },
     {
@@ -260,7 +260,7 @@
     },
     {
       "id": "hatirlatma_08",
-      "title": "Takip Sayfana Uğramak İster misin? ✨",
+      "title": "Takip Sayfana Uğra ✨",
       "body": "Bugünkü ilerlemeni görmek için Takip sayfasına göz atabilirsin."
     },
     {
