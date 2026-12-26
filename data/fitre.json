@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "donemler": [
+    {
+      "yil": 2026,
+      "fitre": 240,
+      "fidye": 240,
+      "gecerlilik_baslangic": "2026-02-19",
+      "gecerlilik_bitis": "2027-02-07",
+      "aciklanma_tarihi": null,
+      "kaynak": null,
+      "nisap_gram_altin": 80.18
+    }
+  ],
+  "bilgi": {
+    "fitre": "Fitre (fıtır sadakası), Ramazan Bayramı’na kavuşan ve temel ihtiyaçlarının dışında nisap miktarı mala sahip olan Müslümanların, kendileri ve bakmakla yükümlü oldukları kişiler için yerine getirmeleri gereken malî bir ibadettir.\n\nRamazan ayı içinde herhangi bir gün verilebilir. Bayram namazından önce verilmesi sünnettir; ihtiyaç sahiplerinin bayram ihtiyaçlarını karşılayabilmesi için erken verilmesi daha iyidir.\n\nFitre, ihtiyaç sahibi ve yoksul Müslümanlara verilir. Anne, baba, dede, nine, eş, çocuk ve torunlara fitre verilmez; ihtiyaç sahibi kardeş ve diğer akrabalara verilebilir.",
+    "fidye": "Kur’ân-ı Kerîm’de, “Oruç tutmaya güç yetiremeyenler, bir yoksul doyumu fidye öder.” (el-Bakara, 2/184) buyrulmaktadır. Buna göre ihtiyarlık ve şifa ümidi olmayan bir hastalık sebebiyle oruç tutamayan kimse, daha sonra bu oruçları kaza etme imkânı bulamazsa, her gününe karşılık bir fidye öder. (Serahsî, el-Mebsût, 3/89; İbn Kudâme, el-Muğnî, 3/151)\n\nFidye verdikten sonra iyileşip oruç tutabilecek duruma gelen kişi, bu oruçları kaza eder.\n\nFidye, ihtiyaç sahibi ve yoksul Müslümanlara verilir. Anne, baba, dede, nine, eş, çocuk ve torunlara fidye verilmez.",
+    "kaza_notu": "Hastalık, yolculuk gibi geçici bir sebeple tutulamayan oruçlar fidye ile değil, sonradan kaza edilerek ödenir.",
+    "kaynak": "Diyanet İşleri Başkanlığı"
+  }
+}
